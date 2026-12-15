@@ -1,4 +1,4 @@
-import { Route, Router, Routes } from 'react-router-dom';
+import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import './App.css';
 import BannerSection from './Component/bannerSection';
 import CategorySection from './Component/categorySection';
@@ -25,9 +25,9 @@ function App() {
         <Router>
         <Routes>
         
-          <Route path="/Login" exact component={LoginPage} />
-          <Route path="/register" component={RegisterPage} />
-          <Route path="/checkout" component={CheckoutPage} />
+          <Route path="/Login" element={<LoginPage />} />
+          <Route path="/register" element={<RegisterPage />} />
+          <Route path="/checkout" element={<CheckoutPage />} />
         
         </Routes>
         </Router>
